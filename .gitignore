@@ -1,0 +1,10 @@
+.venv/
+data/
+new_images/
+runs/**
+!runs/**/
+!runs/mask/weights/best.pt
+*.zip
+*.docx
+*.pdf
+~$*
